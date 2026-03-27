@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Secure Login and Dashboard System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="card-header">
+          <h1>Simple Secure Login</h1>
+          <p>Sign in to access your dashboard</p>
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="username">Username (email)</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="you@example.com"
+              autocomplete="username"
+            />
+            <small class="error" id="usernameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+            />
+            <small class="error" id="passwordError"></small>
+          </div>
+
+          <button type="submit" class="btn primary">Login</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
